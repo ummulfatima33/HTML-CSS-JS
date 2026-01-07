@@ -1,0 +1,109 @@
+:root {
+    /* Instagram-Inspired Brand Colors */
+    --primary-purple: #833AB4;
+    --primary-pink: #E1306C;
+    --primary-orange: #FD1D1D;
+    --gradient-instagram: linear-gradient(45deg, #FD1D1D, #E1306C, #833AB4);
+
+    /* Semantic Overrides for Bootstrap */
+    --bs-primary: var(--primary-purple);
+    --bs-secondary: var(--primary-pink);
+    --bs-success: var(--primary-purple);
+
+    /* Body Defaults (Light Mode) */
+    --body-bg: #FAFAFA;
+    --body-text: #262626;
+    --card-bg: #FFFFFF;
+    --border-color: #DBDBDB;
+}
+
+[data-bs-theme="dark"] {
+    /* Body Defaults (Dark Mode) */
+    --body-bg: #000000;
+    --body-text: #FAFAFA;
+    --card-bg: #121212;
+    --border-color: #262626;
+
+    --bs-body-bg: var(--body-bg);
+    --bs-body-color: var(--body-text);
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--body-bg);
+    color: var(--body-text);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Utilities */
+.text-gold {
+    background: var(--gradient-instagram);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.bg-gold {
+    background: var(--gradient-instagram) !important;
+}
+
+.text-green {
+    color: var(--primary-purple) !important;
+}
+
+.bg-green {
+    background-color: var(--primary-purple) !important;
+}
+
+/* Gradient Text */
+.text-gradient-gold {
+    background: var(--gradient-instagram);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Components */
+.btn-primary {
+    background: var(--gradient-instagram);
+    border: none;
+    color: white;
+    font-weight: 600;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, #E1306C, #833AB4, #5B51D8);
+    border: none;
+}
+
+.btn-outline-success {
+    border-color: var(--primary-purple);
+    color: var(--primary-purple);
+}
+
+.btn-outline-success:hover {
+    background-color: var(--primary-purple);
+    border-color: var(--primary-purple);
+    color: white;
+}
+
+.card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(131, 58, 180, 0.2);
+}
+
+.text-success {
+    color: var(--primary-purple) !important;
+}
+
+.navbar-brand .text-success {
+    color: var(--primary-purple) !important;
+}

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comments - Admin Panel</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <!-- Sidebar -->
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h4 class="fw-bold text-success mb-0"><i class="fa-solid fa-star me-2"></i>Admin<span
+                        class="text-gold">Panel</span></h4>
+            </div>
+            <div class="sidebar-menu">
+                <ul>
+                    <li><a href="index.html"><i class="fa-solid fa-gauge me-2"></i> Dashboard</a></li>
+                    <li><a href="users.html"><i class="fa-solid fa-users me-2"></i> Users</a></li>
+                    <li><a href="videos.html"><i class="fa-solid fa-video me-2"></i> Videos</a></li>
+                    <li><a href="categories.html"><i class="fa-solid fa-list me-2"></i> Categories</a></li>
+                    <li><a href="comments.html" class="active"><i class="fa-solid fa-comments fw-bold me-2"></i>
+                            Comments</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-footer p-3 border-top">
+                <a href="#" class="btn btn-outline-danger w-100 btn-sm"><i class="fa-solid fa-sign-out-alt me-2"></i>
+                    Logout</a>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div id="content" class="main-content">
+            <nav class="navbar navbar-expand-lg rounded mb-4 sticky-top bg-body shadow-sm px-3">
+                <button type="button" id="sidebarCollapse" class="btn btn-light me-3 d-md-none"><i
+                        class="fa-solid fa-bars"></i></button>
+                <h5 class="fw-bold mb-0">Comment Moderation</h5>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item me-3"><button id="theme-toggle"
+                                class="btn btn-sm btn-outline-secondary rounded-circle"><i
+                                    class="fa-solid fa-moon"></i></button></li>
+                        <li class="nav-item"><img
+                                src="https://ui-avatars.com/api/?name=Admin+User&background=14532D&color=fff"
+                                class="rounded-circle" width="35"></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- Filters -->
+            <div class="card border-0 shadow-sm mb-3">
+                <div class="card-body py-3">
+                    <div class="row g-2">
+                        <div class="col-md-4">
+                            <input type="text" id="searchComments" class="form-control form-control-sm"
+                                placeholder="Search comments...">
+                        </div>
+                        <div class="col-md-3 ms-auto">
+                            <select id="statusFilter" class="form-select form-select-sm">
+                                <option value="all">All Comments</option>
+                                <option value="approved">Approved</option>
+                                <option value="pending">Pending</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card border-0 shadow-sm">
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover align-middle mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th class="ps-4" style="width: 40%;">Comment</th>
+                                    <th>Author</th>
+                                    <th>Video</th>
+                                    <th>Date</th>
+                                    <th class="text-end pe-4">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="commentsTableBody">
+                                <tr class="comment-row" data-comment="this is absolute garbage, delete this!"
+                                    data-author="angryuser" data-video="guitar solo" data-status="pending">
+                                    <td class="ps-4">
+                                        <p class="mb-0 small text-truncate-2">"This is absolute garbage, delete this!"
+                                        </p>
+                                    </td>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://ui-avatars.com/api/?name=Angry+User&background=random"
+                                                class="rounded-circle me-2" width="24">
+                                            <small class="fw-bold">AngryUser</small>
+                                        </div>
+                                    </td>
+                                    <td><small class="text-muted">Guitar Solo...</small></td>
+                                    <td class="small text-muted">10 mins ago</td>
+                                    <td class="text-end pe-4">
+                                        <button class="btn btn-sm btn-light text-info view-comment-btn"><i
+                                                class="fa-solid fa-eye"></i></button>
+                                        <button class="btn btn-sm btn-danger text-white delete-comment-btn"><i
+                                                class="fa-solid fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                                <tr class="comment-row" data-comment="great work! i love the lighting in this shot."
+                                    data-author="niceuser" data-video="travel vlog" data-status="approved">
+                                    <td class="ps-4">
+                                        <p class="mb-0 small text-truncate-2">"Great work! I love the lighting in this
+                                            shot."</p>
+                                    </td>
+                                    <td>
+                                        <div class="d-flex align-items-center">
+                                            <img src="https://ui-avatars.com/api/?name=Nice+User&background=random"
+                                                class="rounded-circle me-2" width="24">
+                                            <small class="fw-bold">NiceUser</small>
+                                        </div>
+                                    </td>
+                                    <td><small class="text-muted">Travel Vlog...</small></td>
+                                    <td class="small text-muted">1 hour ago</td>
+                                    <td class="text-end pe-4">
+                                        <button class="btn btn-sm btn-light text-info view-comment-btn"><i
+                                                class="fa-solid fa-eye"></i></button>
+                                        <button class="btn btn-sm btn-light text-danger delete-comment-btn"><i
+                                                class="fa-solid fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/modals.js"></script>
+    <script src="assets/js/admin.js"></script>
+    <script>
+        document.getElementById('sidebarCollapse').addEventListener('click', function () {
+            document.getElementById('sidebar').classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>

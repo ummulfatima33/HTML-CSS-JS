@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - TalentShow</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar (LoggedIn State) -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="index.html">
+                <i class="fa-solid fa-star me-2"></i>Talent<span class="text-gold">Show</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="explore.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="dashboard.html">Dashboard</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <button id="theme-toggle" class="btn btn-outline-secondary btn-sm rounded-circle">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <!-- User Dropdown -->
+                    <div class="dropdown">
+                        <a href="#" class="d-flex align-items-center text-decoration-none dropdown-toggle"
+                            data-bs-toggle="dropdown">
+                            <img src="https://ui-avatars.com/api/?name=User+Name&background=0D8ABC&color=fff" alt="User"
+                                class="rounded-circle me-2" width="35" height="35">
+                            <div class="d-none d-lg-block">
+                                <span class="d-block small fw-bold text-body">John Doe</span>
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+                            <li><a class="dropdown-item" href="profile.html"><i class="fa-solid fa-user me-2"></i> My
+                                    Profile</a></li>
+                            <li><a class="dropdown-item" href="upload.html"><i
+                                        class="fa-solid fa-cloud-upload me-2"></i> Upload Video</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item text-danger" href="index.html"><i
+                                        class="fa-solid fa-sign-out-alt me-2"></i> Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container" style="margin-top: 100px;">
+        <div class="row g-4">
+
+            <!-- Sidebar Navigation -->
+            <div class="col-lg-3">
+                <div class="card shadow-sm">
+                    <div class="card-body p-2">
+                        <div class="list-group user-sidebar list-group-flush">
+                            <a href="dashboard.html" class="list-group-item list-group-item-action active">
+                                <i class="fa-solid fa-gauge me-2"></i> Dashboard
+                            </a>
+                            <a href="profile.html" class="list-group-item list-group-item-action">
+                                <i class="fa-solid fa-user me-2"></i> My Profile
+                            </a>
+                            <a href="upload.html" class="list-group-item list-group-item-action">
+                                <i class="fa-solid fa-video me-2"></i> My Videos
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <i class="fa-solid fa-heart me-2"></i> Liked Videos
+                            </a>
+                            <a href="#" class="list-group-item list-group-item-action">
+                                <i class="fa-solid fa-cog me-2"></i> Settings
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dashboard Content -->
+            <div class="col-lg-9">
+                <!-- Welcome Banner -->
+                <div class="card bg-green text-white mb-4 overflow-hidden border-0">
+                    <div class="card-body p-4 position-relative">
+                        <h3 class="fw-bold">Welcome back, John!</h3>
+                        <p class="mb-0 text-white-50">You have 3 new comments and 50 new views this week.</p>
+                        <i class="fa-solid fa-trophy fa-5x position-absolute"
+                            style="right: 20px; bottom: -20px; opacity: 0.2;"></i>
+                    </div>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="row g-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="rounded-circle bg-light p-3 me-3 text-primary">
+                                    <i class="fa-solid fa-eye fa-2x"></i>
+                                </div>
+                                <div>
+                                    <h6 class="text-muted mb-0">Total Views</h6>
+                                    <h3 class="fw-bold mb-0">12.5K</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="rounded-circle bg-light p-3 me-3 text-success">
+                                    <i class="fa-solid fa-video fa-2x"></i>
+                                </div>
+                                <div>
+                                    <h6 class="text-muted mb-0">Videos Uploaded</h6>
+                                    <h3 class="fw-bold mb-0">24</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body d-flex align-items-center">
+                                <div class="rounded-circle bg-light p-3 me-3 text-warning">
+                                    <i class="fa-solid fa-users fa-2x"></i>
+                                </div>
+                                <div>
+                                    <h6 class="text-muted mb-0">Followers</h6>
+                                    <h3 class="fw-bold mb-0">850</h3>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Videos Table -->
+                <div class="card shadow-sm">
+                    <div class="card-header bg-transparent py-3 border-0">
+                        <h5 class="fw-bold mb-0">Recent Uploads</h5>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="table-responsive">
+                            <table class="table table-hover align-middle mb-0">
+                                <thead class="table-light">
+                                    <tr>
+                                        <th class="ps-4">Video</th>
+                                        <th>Date</th>
+                                        <th>Status</th>
+                                        <th>Views</th>
+                                        <th>Actions</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td class="ps-4">
+                                            <div class="d-flex align-items-center">
+                                                <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?w=100"
+                                                    class="rounded me-3" width="60" alt="Video">
+                                                <span class="fw-semibold">Guitar Solo Cover</span>
+                                            </div>
+                                        </td>
+                                        <td class="text-muted small">Oct 24, 2024</td>
+                                        <td><span
+                                                class="badge bg-success-subtle text-success rounded-pill">Published</span>
+                                        </td>
+                                        <td>1,204</td>
+                                        <td>
+                                            <button class="btn btn-sm btn-light text-primary"><i
+                                                    class="fa-solid fa-edit"></i></button>
+                                            <button class="btn btn-sm btn-light text-danger"><i
+                                                    class="fa-solid fa-trash"></i></button>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td class="ps-4">
+                                            <div class="d-flex align-items-center">
+                                                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=100"
+                                                    class="rounded me-3" width="60" alt="Video">
+                                                <span class="fw-semibold">Drum Practice Session</span>
+                                            </div>
+                                        </td>
+                                        <td class="text-muted small">Oct 20, 2024</td>
+                                        <td><span
+                                                class="badge bg-warning-subtle text-warning rounded-pill">Pending</span>
+                                        </td>
+                                        <td>-</td>
+                                        <td>
+                                            <button class="btn btn-sm btn-light text-primary"><i
+                                                    class="fa-solid fa-edit"></i></button>
+                                            <button class="btn btn-sm btn-light text-danger"><i
+                                                    class="fa-solid fa-trash"></i></button>
+                                        </td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

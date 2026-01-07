@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Details - TalentShow</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-success" href="index.html">
+                <i class="fa-solid fa-star me-2"></i>Talent<span class="text-gold">Show</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="explore.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <button id="theme-toggle" class="btn btn-outline-secondary btn-sm rounded-circle">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <!-- Logged In View for demo -->
+                    <div class="dropdown">
+                        <a href="#" class="d-flex align-items-center text-decoration-none dropdown-toggle"
+                            data-bs-toggle="dropdown">
+                            <img src="https://ui-avatars.com/api/?name=User+Name&background=0D8ABC&color=fff" alt="User"
+                                class="rounded-circle me-2" width="35" height="35">
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0">
+                            <li><a class="dropdown-item" href="profile.html">My Profile</a></li>
+                            <li><a class="dropdown-item" href="dashboard.html">Dashboard</a></li>
+                            <li><a class="dropdown-item text-danger" href="index.html">Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container" style="margin-top: 100px;">
+        <div class="row g-4">
+
+            <!-- Video Player & Details -->
+            <div class="col-lg-8">
+                <!-- Player -->
+                <div class="video-player-wrapper mb-3">
+                    <i class="fa-solid fa-play-circle fa-5x text-white opacity-50"></i>
+                </div>
+
+                <!-- Title & Actions -->
+                <h4 class="fw-bold mb-2">Amazing Guitar Solo Cover - Hotel California</h4>
+
+                <div class="d-flex justify-content-between align-items-center flex-wrap border-bottom pb-3 mb-4">
+                    <div class="text-muted small mb-2 mb-md-0">
+                        <span>12,543 views</span> • <span>Oct 24, 2024</span>
+                    </div>
+
+                    <div class="d-flex gap-2">
+                        <button class="btn btn-light rounded-pill px-3"><i class="fa-solid fa-thumbs-up me-2"></i>
+                            1.2k</button>
+                        <button class="btn btn-light rounded-pill px-3"><i class="fa-solid fa-share me-2"></i>
+                            Share</button>
+                        <button class="btn btn-light rounded-pill px-3"><i class="fa-solid fa-ellipsis-h"></i></button>
+                    </div>
+                </div>
+
+                <!-- Channel Info -->
+                <div class="d-flex align-items-center justify-content-between mb-4">
+                    <div class="d-flex align-items-center">
+                        <img src="https://ui-avatars.com/api/?name=John+Doe&background=random"
+                            class="rounded-circle me-3" width="48" height="48">
+                        <div>
+                            <h6 class="fw-bold mb-0">John Doe</h6>
+                            <small class="text-muted">5.2k subscribers</small>
+                        </div>
+                    </div>
+                    <button class="btn btn-dark rounded-pill px-4 fw-bold">Subscribe</button>
+                </div>
+
+                <!-- Description -->
+                <div class="bg-light p-3 rounded mb-5">
+                    <p class="mb-0 small">This is my cover of the legendary Hotel California solo. I've been practicing
+                        this for months! Hope you enjoy it. Please like and subscribe for more.</p>
+                </div>
+
+                <!-- Comments -->
+                <h5 class="fw-bold mb-4">304 Comments</h5>
+
+                <!-- Add Comment -->
+                <div class="d-flex mb-4">
+                    <img src="https://ui-avatars.com/api/?name=User+Name&background=0D8ABC&color=fff"
+                        class="comment-avatar me-3">
+                    <div class="w-100">
+                        <input type="text" class="form-control border-0 border-bottom rounded-0 px-0"
+                            placeholder="Add a comment...">
+                        <div class="d-flex justify-content-end mt-2">
+                            <button class="btn btn-sm btn-light me-2">Cancel</button>
+                            <button class="btn btn-sm btn-primary">Comment</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Comment List -->
+                <div class="d-flex mb-3">
+                    <img src="https://ui-avatars.com/api/?name=Alice&background=random" class="comment-avatar me-3">
+                    <div>
+                        <div class="d-flex align-items-center gap-2 mb-1">
+                            <h6 class="fw-bold mb-0 small">Alice</h6>
+                            <span class="text-muted small">2 days ago</span>
+                        </div>
+                        <p class="small mb-1">This is absolutely incredible! The tone is perfect.</p>
+                        <div class="d-flex align-items-center gap-3">
+                            <button class="btn btn-link p-0 text-muted small text-decoration-none"><i
+                                    class="fa-solid fa-thumbs-up"></i> 24</button>
+                            <button class="btn btn-link p-0 text-muted small text-decoration-none">Reply</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Videos -->
+            <div class="col-lg-4">
+                <h5 class="fw-bold mb-3">Up Next</h5>
+
+                <div class="d-flex gap-2 mb-3 align-items-start">
+                    <div class="position-relative flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&q=80&w=200"
+                            class="related-video-img">
+                        <span class="video-time" style="font-size: 0.7rem; padding: 1px 4px;">4:20</span>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold mb-1 small text-truncate-2">Learn Drums in 10 Minutes</h6>
+                        <div class="small text-muted">Drum Master</div>
+                        <div class="small text-muted">45k views</div>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-2 mb-3 align-items-start">
+                    <div class="position-relative flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1544155802-e215f9b4869c?auto=format&fit=crop&q=80&w=200"
+                            class="related-video-img">
+                        <span class="video-time" style="font-size: 0.7rem; padding: 1px 4px;">12:05</span>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold mb-1 small text-truncate-2">Stand Up Comedy Special</h6>
+                        <div class="small text-muted">Comedy Store</div>
+                        <div class="small text-muted">102k views</div>
+                    </div>
+                </div>
+
+                <div class="d-flex gap-2 mb-3 align-items-start">
+                    <div class="position-relative flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=200"
+                            class="related-video-img">
+                        <span class="video-time" style="font-size: 0.7rem; padding: 1px 4px;">8:15</span>
+                    </div>
+                    <div>
+                        <h6 class="fw-bold mb-1 small text-truncate-2">Kyoto Travel Vlog 4K</h6>
+                        <div class="small text-muted">Traveler Sarah</div>
+                        <div class="small text-muted">12k views</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

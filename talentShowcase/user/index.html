@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentShow - Discover & Showcase Talent</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <span class="logo-icon me-2">
+                    <i class="fa-solid fa-star"></i>
+                </span>
+                <span class="logo-text">Talent<span class="text-gold">Show</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="explore.html">Explore</a></li>
+                    <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="community.html">Community</a></li>
+                </ul>
+                <div class="d-flex align-items-center gap-3">
+                    <button id="theme-toggle" class="btn btn-outline-secondary btn-sm rounded-circle">
+                        <i class="fa-solid fa-moon"></i>
+                    </button>
+                    <a href="login.html" class="btn btn-outline-success fw-semibold">Login</a>
+                    <a href="register.html" class="btn btn-primary fw-semibold">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Carousel -->
+    <div id="heroCarousel" class="carousel slide hero-section" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active"
+                style="background-image: url('https://images.unsplash.com/photo-1516280440614-6697288d5d38?q=80&w=2070&auto=format&fit=crop');">
+                <div class="carousel-overlay">
+                    <div class="container text-center text-white">
+                        <h1 class="display-3 fw-bold mb-4">Show Your <span class="text-gold">Talent</span> to the World
+                        </h1>
+                        <p class="lead mb-5">Join the largest community of artists, performers, and creators.</p>
+                        <a href="register.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill fw-bold">Get
+                            Started</a>
+                        <a href="explore.html"
+                            class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill fw-bold ms-3">Watch Videos</a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item"
+                style="background-image: url('https://images.unsplash.com/photo-1493225255756-d9584f8606e9?q=80&w=2070&auto=format&fit=crop');">
+                <div class="carousel-overlay">
+                    <div class="container text-center text-white">
+                        <h1 class="display-3 fw-bold mb-4">Discover Rising <span class="text-gold">Stars</span></h1>
+                        <p class="lead mb-5">Browse thousands of performances from every corner of the globe.</p>
+                        <a href="explore.html" class="btn btn-primary btn-lg px-5 py-3 rounded-pill fw-bold">Explore
+                            Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- Featured Videos Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 class="fw-bold">Trending Now</h2>
+                <a href="explore.html" class="text-decoration-none text-success fw-semibold">View All <i
+                        class="fa-solid fa-arrow-right"></i></a>
+            </div>
+
+            <div class="row g-4">
+                <!-- Video Card 1 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1514320291840-2e0a9bf2a9ae?auto=format&fit=crop&q=80&w=400"
+                                class="card-img-top video-card-img" alt="Video Thumbnail">
+                            <span class="video-time">3:45</span>
+                            <div class="position-absolute top-50 start-50 translate-middle opacity-0 hover-show">
+                                <i class="fa-solid fa-play-circle fa-3x text-white"></i>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-truncate">Amazing Guitar Solo Cover</h5>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fa-solid fa-user-circle fa-lg me-2 text-muted"></i>
+                                <span class="small text-muted">John Doe</span>
+                            </div>
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span><i class="fa-solid fa-eye me-1"></i> 1.2k views</span>
+                                <span>2 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 2 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1533174072545-e8d4aa97edf9?auto=format&fit=crop&q=80&w=400"
+                                class="card-img-top video-card-img" alt="Video Thumbnail">
+                            <span class="video-time">2:10</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-truncate">Street Magic Trick Revealed</h5>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fa-solid fa-user-circle fa-lg me-2 text-muted"></i>
+                                <span class="small text-muted">Magic Mike</span>
+                            </div>
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span><i class="fa-solid fa-eye me-1"></i> 850 views</span>
+                                <span>5 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 3 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&q=80&w=400"
+                                class="card-img-top video-card-img" alt="Video Thumbnail">
+                            <span class="video-time">5:00</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-truncate">Cinematic Travel Vlog 2024</h5>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fa-solid fa-user-circle fa-lg me-2 text-muted"></i>
+                                <span class="small text-muted">Traveler Sarah</span>
+                            </div>
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span><i class="fa-solid fa-eye me-1"></i> 3.5k views</span>
+                                <span>1 week ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 4 -->
+                <div class="col-md-3">
+                    <div class="card h-100">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1544155802-e215f9b4869c?auto=format&fit=crop&q=80&w=400"
+                                class="card-img-top video-card-img" alt="Video Thumbnail">
+                            <span class="video-time">1:30</span>
+                        </div>
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold text-truncate">Stand-up Comedy Highlights</h5>
+                            <div class="d-flex align-items-center mb-2">
+                                <i class="fa-solid fa-user-circle fa-lg me-2 text-muted"></i>
+                                <span class="small text-muted">Laugh Factory</span>
+                            </div>
+                            <div class="d-flex justify-content-between small text-muted">
+                                <span><i class="fa-solid fa-eye me-1"></i> 10k views</span>
+                                <span>3 days ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3 text-success">Talent<span class="text-gold">Show</span></h5>
+                    <p class="text-muted small">The ultimate platform for showcasing your unique talents to a global
+                        audience. Join us today and let the world see what you can do.</p>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-bold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-decoration-none text-muted">About Us</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Contact</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6 class="fw-bold mb-3">Legal</h6>
+                    <ul class="list-unstyled small">
+                        <li><a href="#" class="text-decoration-none text-muted">Privacy Policy</a></li>
+                        <li><a href="#" class="text-decoration-none text-muted">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h6 class="fw-bold mb-3">Newsletter</h6>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control" placeholder="Enter your email">
+                        <button class="btn btn-primary" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="border-top pt-4 mt-4 text-center text-muted small">
+                © 2025 TalentShow. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

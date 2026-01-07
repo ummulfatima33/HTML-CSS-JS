@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Admin Panel</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/theme.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <!-- Sidebar -->
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h4 class="fw-bold text-success mb-0"><i class="fa-solid fa-star me-2"></i>Admin<span
+                        class="text-gold">Panel</span></h4>
+            </div>
+            <div class="sidebar-menu">
+                <ul>
+                    <li><a href="index.html"><i class="fa-solid fa-gauge me-2"></i> Dashboard</a></li>
+                    <li><a href="users.html"><i class="fa-solid fa-users me-2"></i> Users</a></li>
+                    <li><a href="videos.html"><i class="fa-solid fa-video me-2"></i> Videos</a></li>
+                    <li><a href="categories.html"><i class="fa-solid fa-list me-2"></i> Categories</a></li>
+                    <li><a href="comments.html"><i class="fa-solid fa-comments me-2"></i> Comments</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-footer p-3 border-top">
+                <a href="#" class="btn btn-outline-danger w-100 btn-sm"><i class="fa-solid fa-sign-out-alt me-2"></i>
+                    Logout</a>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <div id="content" class="main-content">
+            <nav class="navbar navbar-expand-lg rounded mb-4 sticky-top bg-body shadow-sm px-3">
+                <button type="button" id="sidebarCollapse" class="btn btn-light me-3 d-md-none"><i
+                        class="fa-solid fa-bars"></i></button>
+                <h5 class="fw-bold mb-0">My Profile</h5>
+                <div class="collapse navbar-collapse">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item me-3"><button id="theme-toggle"
+                                class="btn btn-sm btn-outline-secondary rounded-circle"><i
+                                    class="fa-solid fa-moon"></i></button></li>
+                        <li class="nav-item"><img
+                                src="https://ui-avatars.com/api/?name=Admin+User&background=833AB4&color=fff"
+                                class="rounded-circle" width="35"></li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="row">
+                <div class="col-md-8 mx-auto">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-header bg-transparent py-3">
+                            <h6 class="fw-bold mb-0">Profile Information</h6>
+                        </div>
+                        <div class="card-body">
+                            <div class="text-center mb-4">
+                                <img src="https://ui-avatars.com/api/?name=Admin+User&background=833AB4&color=fff&size=120"
+                                    class="rounded-circle mb-3" width="120">
+                                <div><button class="btn btn-sm btn-outline-primary">Change Avatar</button></div>
+                            </div>
+                            <form id="profileForm">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Full Name</label>
+                                        <input type="text" class="form-control" value="Admin User">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Email Address</label>
+                                        <input type="email" class="form-control" value="admin@talentshow.com">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Role</label>
+                                        <input type="text" class="form-control" value="Super Admin" readonly>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label fw-bold">Phone</label>
+                                        <input type="tel" class="form-control" value="+1 234 567 8900">
+                                    </div>
+                                    <div class="col-12">
+                                        <label class="form-label fw-bold">Bio</label>
+                                        <textarea class="form-control"
+                                            rows="3">Platform administrator managing user content and community.</textarea>
+                                    </div>
+                                    <div class="col-12">
+                                        <hr>
+                                        <h6 class="fw-bold mb-3">Change Password</h6>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label fw-bold">Current Password</label>
+                                        <input type="password" class="form-control">
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label fw-bold">New Password</label>
+                                        <input type="password" class="form-control">
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label class="form-label fw-bold">Confirm Password</label>
+                                        <input type="password" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="d-flex gap-2 mt-4">
+                                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                                    <a href="index.html" class="btn btn-secondary">Cancel</a>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/admin.js"></script>
+    <script>
+        document.getElementById('sidebarCollapse').addEventListener('click', function () {
+            document.getElementById('sidebar').classList.toggle('active');
+        });
+    </script>
+</body>
+
+</html>
